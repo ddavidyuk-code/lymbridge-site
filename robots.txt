@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /preview.html
+
+Sitemap: https://ddavidyuk-code.github.io/lymbridge-site/sitemap.xml
